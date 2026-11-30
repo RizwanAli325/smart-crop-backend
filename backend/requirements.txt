@@ -1,0 +1,14 @@
+Flask
+flask-cors
+pymongo
+requests
+pandas
+scikit-learn
+flask
+flask-cors
+pymongo
+requests
+numpy
+pandas
+scikit-learn
+gunicorn
